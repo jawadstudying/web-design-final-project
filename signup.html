@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your IronPulse Gym membership account">
+  <meta name="author" content="Jawad Chahine">
+  <title>IronPulse Gym | Sign Up</title>
+  <!-- 1. Bootstrap first, 2. my shared styles, 3. my page styles -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- ===== HEADER: same on all 9 pages (only moves) ===== -->
+  <header id="top">
+    <a href="index.html"><img src="images/logo.png" alt="IronPulse Gym logo" class="logo"></a>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="has-submenu">
+          <a href="signup.html" class="active">Join &#9662;</a>
+          <ul class="submenu">
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a href="survey.html">Survey</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-title">
+    <h1>Sign Up</h1>
+  </section>
+
+  <main class="container">
+    <section>
+      <form class="form-box" method="post" action="">
+        <h2>Create your account</h2>
+
+        <fieldset>
+          <legend>Personal information</legend>
+          <label for="first-name">First name</label>
+          <input type="text" id="first-name" name="first-name" required>
+
+          <label for="last-name">Last name</label>
+          <input type="text" id="last-name" name="last-name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="name@domain.com" required>
+
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="70 123 456">
+
+          <label for="birth-date">Date of birth</label>
+          <input type="date" id="birth-date" name="birth-date">
+        </fieldset>
+
+        <fieldset>
+          <legend>Password</legend>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required>
+
+          <label for="confirm-password">Confirm password</label>
+          <input type="password" id="confirm-password" name="confirm-password" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Membership</legend>
+          <label>Choose a plan</label>
+          <input type="radio" id="plan-basic" name="plan" value="basic" checked>
+          <label for="plan-basic" class="choice-label">Basic</label>
+          <input type="radio" id="plan-plus" name="plan" value="plus">
+          <label for="plan-plus" class="choice-label">Plus</label>
+          <input type="radio" id="plan-premium" name="plan" value="premium">
+          <label for="plan-premium" class="choice-label">Premium</label>
+
+          <label>I am interested in</label>
+          <input type="checkbox" id="interest-weights" name="interest" value="weights">
+          <label for="interest-weights" class="choice-label">Weights</label>
+          <input type="checkbox" id="interest-classes" name="interest" value="classes">
+          <label for="interest-classes" class="choice-label">Group classes</label>
+          <input type="checkbox" id="interest-boxing" name="interest" value="boxing">
+          <label for="interest-boxing" class="choice-label">Boxing</label>
+        </fieldset>
+
+        <p class="form-buttons">
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree" class="choice-label">I agree to the gym rules</label>
+        </p>
+
+        <p class="form-buttons">
+          <!-- Bootstrap button classes on normal submit / reset inputs -->
+          <input type="submit" value="Sign Up" class="btn btn-warning">
+          <input type="reset" value="Clear" class="btn btn-secondary">
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER: same on all 9 pages ===== -->
+  <footer>
+    <p>&copy; 2026 IronPulse Gym &mdash; Hamra Street, Beirut, Lebanon</p>
+    <p><a href="mailto:info@ironpulsegym.com">info@ironpulsegym.com</a> | 01 234 567</p>
+  </footer>
+  <a href="#top" class="back-to-top">&#8679; Top</a>
+</body>
+</html>

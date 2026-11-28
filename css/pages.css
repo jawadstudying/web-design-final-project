@@ -1,0 +1,356 @@
+/* ==========================================================
+   pages.css  -  CSS FILE 2 of 2
+   Styles for the parts that belong to ONE page.
+   Each section says which page uses it:
+
+     1. HOME          index.html
+     2. ABOUT         about.html
+     3. SERVICES      services.html
+     4. GALLERY       gallery.html
+     5. FORMS         signup.html, survey.html, contact.html
+     6. CONTACT       contact.html
+     7. FAQ           faq.html
+     8. TESTIMONIALS  testimonials.html
+     9. RESPONSIVE    @media rules for all the sections above
+   ========================================================== */
+
+
+/* ---------- 1. HOME (index.html) ---------- */
+
+/* big banner with a background photo */
+.hero-banner {
+  background-image: url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-banner h1 {
+  font-size: 50px;
+  text-transform: uppercase;
+  animation: fadein 2s ease-in 0s 1 normal;   /* name, duration, timing, delay, count, direction */
+}
+
+@keyframes fadein {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-banner p {
+  font-size: 20px;
+}
+
+/* the 3 boxes under the alert (Expert Coaches, 20+ Classes, Open Early) */
+.feature-box {
+  background-color: white;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+
+/* ---------- 2. ABOUT (about.html) ---------- */
+
+/* image on the right, text flows around it */
+.photo-float-right {
+  float: right;
+  width: 300px;
+  margin: 0 0 15px 20px;
+  border-radius: 10px;
+}
+
+.clear-float {
+  clear: both;
+}
+
+/* the story text split into 2 columns */
+.story-columns {
+  column-count: 2;
+  column-gap: 40px;
+  column-rule: 1px solid #ff6b00;
+}
+
+/* two photos that overlap each other */
+.overlap-photos {
+  position: relative;
+  height: 320px;
+  margin-top: 20px;
+}
+
+.overlap-photos img {
+  position: absolute;
+  width: 300px;
+  border: 5px solid white;
+}
+
+.photo-back {
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.photo-front {
+  top: 80px;
+  left: 180px;
+  z-index: 2;                 /* higher z-index = on top */
+}
+
+
+/* ---------- 3. SERVICES (services.html) ---------- */
+
+/* the 6 program boxes in a grid: 3 columns */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-box {
+  position: relative;          /* so the "Popular" tag can sit in its corner */
+  background-color: white;
+  border-top: 5px solid #ff6b00;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.tag-popular {
+  position: absolute;
+  top: -12px;
+  right: 10px;
+  background-color: #1b1b1b;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+
+/* membership prices (description list) */
+dt {
+  color: #ff6b00;
+  font-size: 18px;
+}
+
+dd {
+  margin-bottom: 10px;
+}
+
+/* nested list: first level square, second level circle */
+.amenities li {
+  list-style-type: square;
+}
+
+.amenities li li {
+  list-style-type: circle;
+}
+
+
+/* ---------- 4. GALLERY (gallery.html) ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery-grid figure {
+  margin: 0;
+  background-color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.gallery-grid img:hover {
+  opacity: 0.6;
+}
+
+.gallery-grid figcaption {
+  text-align: center;
+  padding-top: 8px;
+}
+
+/* the photo edited in Photoshop takes 2 columns */
+.gallery-grid .photoshop-edited {
+  grid-column: span 2;
+  border: 3px solid #ff6b00;
+}
+
+
+/* ---------- 5. FORMS (signup.html, survey.html, contact.html) ---------- */
+.form-box {
+  background-color: white;
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 25px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+/* labels next to radio buttons / checkboxes stay normal */
+.form-box .choice-label {
+  display: inline;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"],
+.form-box input[type="tel"],
+.form-box input[type="date"],
+.form-box input[type="number"],
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbbbbb;
+  border-radius: 5px;
+}
+
+.form-box fieldset {
+  border: 1px solid #dddddd;
+  padding: 10px 15px;
+  margin-top: 15px;
+}
+
+.form-box legend {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff6b00;
+  width: auto;
+  float: none;
+  padding: 0 5px;
+}
+
+.form-buttons {
+  margin-top: 20px;
+}
+
+
+/* ---------- 6. CONTACT (contact.html) ---------- */
+.contact-details {
+  background-color: #1b1b1b;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.contact-details h3 {
+  color: #ff6b00;
+}
+
+.contact-details a {
+  color: white;
+}
+
+.map-frame {
+  width: 100%;
+  height: 300px;
+  border: none;
+  margin-top: 20px;
+}
+
+
+/* ---------- 7. FAQ (faq.html) ---------- */
+.faq-question-list a {
+  text-decoration: none;
+}
+
+.faq-question-list a:hover {
+  text-decoration: underline;
+}
+
+.faq-answer {
+  background-color: white;
+  border-left: 5px solid #ff6b00;
+  padding: 15px 20px;
+  margin-top: 15px;
+}
+
+.faq-answer h3 {
+  font-size: 18px;
+}
+
+
+/* ---------- 8. TESTIMONIALS (testimonials.html) ---------- */
+.reviews-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.review-card {
+  flex: 1 1 280px;               /* grow, shrink, start width */
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px #cccccc;
+}
+
+.review-card img {
+  width: 100px;
+  height: 100px;
+}
+
+.stars {
+  color: #ff6b00;
+  font-size: 22px;
+}
+
+
+/* ---------- 9. RESPONSIVE: tablets and phones (screen < 768px) ---------- */
+@media screen and (max-width: 768px) {
+  .hero-banner h1 {
+    font-size: 32px;
+  }
+
+  .services-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;   /* 1 column instead of 3 */
+  }
+
+  .gallery-grid .photoshop-edited {
+    grid-column: span 1;
+  }
+
+  .story-columns {
+    column-count: 1;
+  }
+
+  .photo-float-right {
+    float: none;
+    width: 100%;
+    margin: 0 0 15px 0;
+  }
+
+  .overlap-photos img {
+    width: 200px;
+  }
+
+  .photo-front {
+    left: 100px;
+  }
+}
